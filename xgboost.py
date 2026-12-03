@@ -61,10 +61,11 @@ for site in ls_sites:
     best_model = grid.best_estimator_
 
     y_pred = best_model.predict(X_val)
+    y_train_pred = best_model.predict(X_train)
 
     # Non-linear calibration using actual value as reference
     calib_model = LinearRegression()
-    calib_model.fit(X_val, y_val - y_pred)
+    calib_model.fit(X_train, y_train - y_train_pred)
     y_pred_residual = calib_model.predict(X_val)
     y_pred_calib = y_pred + y_pred_residual
     
