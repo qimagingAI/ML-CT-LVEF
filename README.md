@@ -19,7 +19,7 @@ This repository contains the code and resources for the paper “**Ejection frac
 
 2. **External evaluation with Echocardiographic LVEF**: AI CT LVEF showed a moderate correlation with echocardiographic LVEF (r = 0.72), reaching an AUC of 0.91 and a negative predictive value of 96% for identifying reduced LVEF.
 
-3. **Risk stratification in NLST**: Reduced LVEF (AI CT) was associated with a 13-fold increase in the risk of cardiovascular death and a 4-fold increase for all-cause death in the National Lung Screening Trial (NLST).
+3. **Risk stratification in NLST**: Reduced LVEF (AI CT) was associated with a 7-fold increase in the risk of cardiovascular death and a 3-fold increase for all-cause death in the National Lung Screening Trial (NLST).
 
 **Conclusion**: Opportunistic AI LVEF from chest CT scans provides not only a quantitative measure of cardiac function but also serves as a powerful predictor of adverse outcomes. 
 
