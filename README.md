@@ -54,7 +54,7 @@ The cLSTM code is publicly available under a Creative Commons BY-NC license at h
 
 ## Graphical abstract
 
-![Central_figure.png](figure_central3_crop.tif)
+![Central_figure.png](Updated_fig.png)
 
 
 
